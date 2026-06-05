@@ -4,8 +4,6 @@ An experienced **Analytics Software Developer** specializing in building high-pe
 
 ---
 
----
-
 ## 🔭 What I'm Up To
 * 🛠️ **Current Project:** Building a custom enterprise **AI/ML predictive system** integrated with a **React** frontend  and **FastAPI** backend with robust database storage.
 
